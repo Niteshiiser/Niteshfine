@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+
+    background-image: url("bio-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    background-color: #f7faf9;
+}
+/* Hero */
+.hero {
+   
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 43px;    /*hi krishna */
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;  /*iiser biology writing and all below hi krihnsa*/
+    opacity: 0.95;
+}
+
+/* Layout */
+.container {
+    max-width: 900px;
+    margin: -40px auto 60px;
+    padding: 0 20px;
+}
+
+/* Cards */
+.card {
+    background: rgba(244, 251, 246, 0.7); /* soft green glass */
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    border-radius: 14px;
+    padding: 20px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+   
+    margin-bottom: 8px; /* spacing between cards */
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Internship items */
+.item {
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #555;
+}
+.email {
+    color: #7d88e5;   /* bright purple-blue */
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.email:hover {
+    text-decoration: underline;
+}
+/* NEW / Additional Cards — match existing cards */
+.card {
+    background: rgba(244, 251, 246, 0.7);   /* soft green glass */
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    border-radius: 14px;
+    padding: 20px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    border: none;
+
+    margin-bottom: 24px;  /* spacing between cards */
+    font-size: 17px;      /* comfortable reading */
+}
+.card h2 {
+    font-size: 28px;
+          /* matches your purple theme */
+    margin-bottom: 12px;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+.card li {
+    margin-bottom: 8px;
+    padding-left: 6px;
+
+}
+.lab-list {
+    list-style: none;      /* bullets removed */
+    padding-left: 28px;    /* THIS moves content right */
+}
+
+.lab-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.lab-name {
+    font-weight: 500;
+}
+
+.lab-actions {
+    display: flex;
+    gap: 16px;
+}
+
+.lab-link {
+    font-size: 14px;
+    color: #2f855a;   /* soft academic green */
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.lab-link:hover {
+    text-decoration: underline;
+}
+
+/* Add bullet dot before lab course names */
+.lab-item {
+    position: relative;
+    padding-left: 18px;
+}
+
+
